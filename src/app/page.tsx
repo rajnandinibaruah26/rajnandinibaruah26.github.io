@@ -48,7 +48,7 @@ export default function HomePage() {
   }, []);
 
   const cmdActions = [
-    { label: "01 / Architecture Blueprints", action: () => { window.location.hash = "#blueprints"; } },
+    { label: "01 / Architecture Projects", action: () => { window.location.hash = "#blueprints"; } },
     { label: "02 / IEEE Research Charts", action: () => { window.location.hash = "#research"; } },
     { label: "03 / Stack Radar & Coursework", action: () => { window.location.hash = "#skills"; } },
     { label: "04 / Leadership, IP & Certs", action: () => { window.location.hash = "#journey"; } },
