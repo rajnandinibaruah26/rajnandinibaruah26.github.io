@@ -18,7 +18,7 @@ export function ProjectsSection() {
   }, [activeIdx, project.nodes.length]);
 
   return (
-    <section id="projects" className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <section id="blueprints" className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
           <p className="font-mono text-xs font-semibold uppercase tracking-widest text-blush-600 mb-1">
