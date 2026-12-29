@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { ExternalLink } from "lucide-react";
 import { PROFILE, PROJECTS } from "@/data/portfolio";
 
-export function BlueprintsSection() {
+export function ProjectsSection() {
   const [activeIdx, setActiveIdx] = useState(0);
   const [activeStage, setActiveStage] = useState(0);
   const project = PROJECTS[activeIdx];
@@ -18,11 +18,11 @@ export function BlueprintsSection() {
   }, [activeIdx, project.nodes.length]);
 
   return (
-    <section id="blueprints" className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <section id="projects" className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
           <p className="font-mono text-xs font-semibold uppercase tracking-widest text-blush-600 mb-1">
-            01 / Interactive Blueprints
+            01 / Interactive Projects
           </p>
           <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-stone-900 tracking-tight">
             Selected Engineering Systems
