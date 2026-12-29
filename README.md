@@ -1,6 +1,6 @@
 # Rajnandini Baruah — Interactive Portfolio
 
-**Live Site:** [https://YOUR-VERCEL-URL.vercel.app](https://YOUR-VERCEL-URL.vercel.app)
+**Live Site:** [https://rajnandinibaruah26-github-io.vercel.app/](https://rajnandinibaruah26-github-io.vercel.app/)
 
 Modern modular portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **React Hook Form + Zod**, **Lucide React**, **Chart.js**, and **Resend**.
 
@@ -10,8 +10,3 @@ Modern modular portfolio built with **Next.js (App Router)**, **TypeScript**, **
 - **Interactive UI:** Split curtain intro, click-to-pause 3D profile pass, Pac-Man scroll tracker, and `⌘K` quick jump.
 - **Contact API:** Server-side Zod validation + email delivery via Resend (`/api/contact`).
 
-## Local Setup
-
-1. Install dependencies:
-   ```bash
-   npm install --legacy-peer-deps
