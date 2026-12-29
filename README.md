@@ -1,6 +1,6 @@
 # Rajnandini Baruah — Interactive Portfolio
 
-**Live Site:** [https://YOUR-VERCEL-URL.vercel.app](https://rajnandinibaruah26-github-io.vercel.app/)
+**Live Site:** [https://rajnandinibaruah26-github-io.vercel.app/](https://rajnandinibaruah26-github-io.vercel.app/)
 
 Modern modular portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **React Hook Form + Zod**, **Lucide React**, **Chart.js**, and **Resend**.
 
