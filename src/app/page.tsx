@@ -7,7 +7,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { PacmanScrollRunner } from "@/components/layout/PacmanScrollRunner";
 import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { BlueprintsSection } from "@/components/sections/BlueprintsSection";
+import { ProjectsSection } from "@/components/sections/ProjectsSection";
 import { ResearchSection } from "@/components/sections/ResearchSection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
 import { JourneySection } from "@/components/sections/JourneySection";
