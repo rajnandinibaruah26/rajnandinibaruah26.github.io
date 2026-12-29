@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Rajnandini Baruah — GenAI, ML & Systems Portfolio",
     description:
-      "Interactive architecture blueprints, IEEE ICICAIEECE 2027 co-authored research, and registered software IP.",
+      "Interactive project pipelines, IEEE ICICAIEECE 2027 co-authored research, and registered software IP.",
     type: "website",
   },
 };

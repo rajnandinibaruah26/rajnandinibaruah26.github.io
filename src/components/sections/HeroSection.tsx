@@ -69,10 +69,10 @@ export function HeroSection({ onOpenResume, onCopyEmail }: HeroSectionProps) {
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
-                href="#blueprints"
+                href="#projects"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blush-500 text-white text-sm font-semibold shadow-sm hover:bg-blush-600 hover:-translate-y-0.5 transition-all"
               >
-                Explore Blueprints
+                Explore Projects
                 <ArrowRight className="w-4 h-4" />
               </a>
               <Button variant="outline" onClick={onOpenResume}>

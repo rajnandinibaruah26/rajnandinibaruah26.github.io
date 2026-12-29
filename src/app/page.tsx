@@ -7,7 +7,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { PacmanScrollRunner } from "@/components/layout/PacmanScrollRunner";
 import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { BlueprintsSection } from "@/components/sections/BlueprintsSection";
+import { ProjectsSection } from "@/components/sections/ProjectsSection";
 import { ResearchSection } from "@/components/sections/ResearchSection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
 import { JourneySection } from "@/components/sections/JourneySection";
@@ -48,7 +48,7 @@ export default function HomePage() {
   }, []);
 
   const cmdActions = [
-    { label: "01 / Architecture Blueprints", action: () => { window.location.hash = "#blueprints"; } },
+    { label: "01 / Featured Projects", action: () => { window.location.hash = "#projects"; } },
     { label: "02 / IEEE Research Charts", action: () => { window.location.hash = "#research"; } },
     { label: "03 / Stack Radar & Coursework", action: () => { window.location.hash = "#skills"; } },
     { label: "04 / Leadership, IP & Certs", action: () => { window.location.hash = "#journey"; } },
@@ -73,7 +73,7 @@ export default function HomePage() {
         <div className="pointer-events-none absolute top-32 -right-24 w-80 h-80 rounded-full bg-matcha-100/85 blur-3xl float-delay" />
 
         <HeroSection onOpenResume={() => setResumeOpen(true)} onCopyEmail={copyEmail} />
-        <BlueprintsSection />
+        <ProjectsSection />
         <ResearchSection />
         <SkillsSection />
         <JourneySection />

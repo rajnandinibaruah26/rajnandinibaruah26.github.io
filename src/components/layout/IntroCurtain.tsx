@@ -33,7 +33,7 @@ export function IntroCurtain({ runKey }: IntroCurtainProps) {
 
   const stepLabel =
     progress <= 25
-      ? "Brewing matcha blueprints..."
+      ? "Brewing matcha projects..."
       : progress <= 62
       ? "Powering up Pac-Man track..."
       : "Ready — welcome!";

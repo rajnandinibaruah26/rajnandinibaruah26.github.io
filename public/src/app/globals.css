@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #FFFBF7;
+  --ink: #1C1917;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+.dot-bg {
+  background-image: radial-gradient(#E7DDD5 1.1px, transparent 1.1px);
+  background-size: 24px 24px;
+}
+
+/* Split Studio Curtain Intro */
+.curtain-panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: #FFFBF7;
+  transition: transform 0.75s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.curtain-top { top: 0; border-bottom: 1px solid #F3E8E2; }
+.curtain-bottom { bottom: 0; border-top: 1px solid #F3E8E2; }
+.curtain-open .curtain-top { transform: translateY(-102%); }
+.curtain-open .curtain-bottom { transform: translateY(102%); }
+
+@keyframes gentleFloat {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(14px, -18px) scale(1.04); }
+}
+.float-slow { animation: gentleFloat 11s ease-in-out infinite; }
+.float-delay { animation: gentleFloat 14s ease-in-out 2.5s infinite reverse; }
+
+/* 3D Rotating RB Access Pass */
+.card-scene {
+  perspective: 1200px;
+  width: 280px;
+  height: 368px;
+}
+@keyframes spinCard {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
+}
+.card-3d {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: spinCard 16s linear infinite;
+  cursor: pointer;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.card-3d.is-paused {
+  animation: none;
+  transform: rotateY(180deg);
+}
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.card-back {
+  transform: rotateY(180deg);
+}
+
+/* Continuous SVG Pipeline Flow */
+@keyframes dashFlow {
+  to { stroke-dashoffset: -36; }
+}
+.flow-line-active {
+  stroke-dasharray: 10 4;
+  animation: dashFlow 0.55s linear infinite;
+}
+
+@keyframes pulseNode {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(242, 72, 119, 0.28); }
+  50% { transform: scale(1.03); box-shadow: 0 0 0 10px rgba(242, 72, 119, 0); }
+}
+.node-active {
+  animation: pulseNode 0.9s ease-in-out;
+  border-color: #F24877 !important;
+  background-color: #FFF1F5 !important;
+}
+
+/* Tech Marquee */
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 28s linear infinite;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.bento-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+}
+.bento-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px -12px rgba(88, 135, 27, 0.12);
+  border-color: #D2E8A8;
+}
+
+/* Pac-Man Scroll Runner Animations */
+@keyframes chompTop {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-32deg); }
+}
+@keyframes chompBottom {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(32deg); }
+}
+@keyframes ghostFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-2.5px); }
+}
+.pac-top { transform-origin: 16px 16px; animation: chompTop 0.34s ease-in-out infinite; }
+.pac-bot { transform-origin: 16px 16px; animation: chompBottom 0.34s ease-in-out infinite; }
+.pac-fast .pac-top, .pac-fast .pac-bot { animation-duration: 0.16s; }
+.ghost-svg { animation: ghostFloat 0.9s ease-in-out infinite; }
